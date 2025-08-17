@@ -16,12 +16,15 @@ This project has number of features :
        3- a worker process listens to the queue for any incoming message then it reads the image from temp place,
      converts it to a .webp format and saves the image in the "final location" and calls API to update the post status to 'A' which is active
      and the updated path for the webp image
+     
 Areas of imporvements :
   - client side styling
   - Adding Unit tests (started but didn't complete it)
   - signalR connection from server to client so that client is updated with any new post reight away (currently,a call is done every 5 seconds)
   - unified messaging from server to client and showing more customer-friendly messages
   -  changing the worker process to Azure FUnction APP for a cloud managed solution (currently, the function is created but didn't continue this path )
+
+    
 How to use this project:
   - get latest version of the code (client and server) on local machine
   - Get google clientId for google authentication
