@@ -10,7 +10,7 @@ This project has number of features :
    - added interceptor in client side to add the token with every request automatically
    - a client side valdidation for tweet text character counter that validates text doesn't exceed 140 character long
    - added image preview to preview image before adding and validation is added to accept only up to 2MB images
-   - Posts are gone through two steps :
+   - Posts go through two steps :
        1- user post a tweet, it's validated and saved to DB with status "P" which is "under processing"
        2- after saving to Blob storage "temp-storage" a message is added to the message queue with postid and image
        3- a worker process listens to the queue for any incoming message then it reads the image from temp place,
