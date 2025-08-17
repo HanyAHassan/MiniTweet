@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\Dotnet - Angular\\miniTweet\\minitweet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D5962EC-A3D4-4634-8180-57F1E69C1F86}|ImageProcessingWorker\\ImageProcessingWorker.csproj|d:\\projects\\dotnet - angular\\minitweet\\minitweet\\imageprocessingworker\\imageprocessingworker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7D5962EC-A3D4-4634-8180-57F1E69C1F86}|ImageProcessingWorker\\ImageProcessingWorker.csproj|solutionrelative:imageprocessingworker\\imageprocessingworker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{156BF59E-8426-47AC-B167-CC5C13E36B97}|MiniTweet.WebAPI\\MiniTweet.WebAPI.csproj|d:\\projects\\dotnet - angular\\minitweet\\minitweet\\minitweet.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{156BF59E-8426-47AC-B167-CC5C13E36B97}|MiniTweet.WebAPI\\MiniTweet.WebAPI.csproj|solutionrelative:minitweet.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Projects\\Dotnet - Angular\\miniTweet\\minitweet\\MiniTweet.WebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "MiniTweet.WebAPI\\appsettings.json",
+              "ToolTip": "D:\\Projects\\Dotnet - Angular\\miniTweet\\minitweet\\MiniTweet.WebAPI\\appsettings.json",
+              "RelativeToolTip": "MiniTweet.WebAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-17T11:50:46.587Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ImageProcessingWorker",
+              "DocumentMoniker": "D:\\Projects\\Dotnet - Angular\\miniTweet\\minitweet\\ImageProcessingWorker\\ImageProcessingWorker.csproj",
+              "RelativeDocumentMoniker": "ImageProcessingWorker\\ImageProcessingWorker.csproj",
+              "ToolTip": "D:\\Projects\\Dotnet - Angular\\miniTweet\\minitweet\\ImageProcessingWorker\\ImageProcessingWorker.csproj",
+              "RelativeToolTip": "ImageProcessingWorker\\ImageProcessingWorker.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-17T11:56:30.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

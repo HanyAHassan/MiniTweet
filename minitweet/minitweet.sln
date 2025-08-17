@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "minitweet.domain", "minitweet.domain\minitweet.domain.csproj", "{E755818D-FCB5-4AE3-A162-493BD5F45E93}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "minitweet.application", "minitweet.application\minitweet.application.csproj", "{C53F56B6-C562-4B0A-ADBA-4A7652AD78FE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "minitweet.infrastructure", "minitweet.infrastructure\minitweet.infrastructure.csproj", "{2AE8A9CC-5A34-429F-8F0F-65A44C8310FB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiniTweet.WebAPI", "MiniTweet.WebAPI\MiniTweet.WebAPI.csproj", "{156BF59E-8426-47AC-B167-CC5C13E36B97}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageResizeFunction", "ImageResizeFunction\ImageResizeFunction.csproj", "{DF7A6C10-3310-45A0-926B-E3B43C5044E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageProcessingWorker", "ImageProcessingWorker\ImageProcessingWorker.csproj", "{7D5962EC-A3D4-4634-8180-57F1E69C1F86}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E755818D-FCB5-4AE3-A162-493BD5F45E93}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E755818D-FCB5-4AE3-A162-493BD5F45E93}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E755818D-FCB5-4AE3-A162-493BD5F45E93}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E755818D-FCB5-4AE3-A162-493BD5F45E93}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C53F56B6-C562-4B0A-ADBA-4A7652AD78FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C53F56B6-C562-4B0A-ADBA-4A7652AD78FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C53F56B6-C562-4B0A-ADBA-4A7652AD78FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C53F56B6-C562-4B0A-ADBA-4A7652AD78FE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2AE8A9CC-5A34-429F-8F0F-65A44C8310FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2AE8A9CC-5A34-429F-8F0F-65A44C8310FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2AE8A9CC-5A34-429F-8F0F-65A44C8310FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2AE8A9CC-5A34-429F-8F0F-65A44C8310FB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{156BF59E-8426-47AC-B167-CC5C13E36B97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{156BF59E-8426-47AC-B167-CC5C13E36B97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{156BF59E-8426-47AC-B167-CC5C13E36B97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{156BF59E-8426-47AC-B167-CC5C13E36B97}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DF7A6C10-3310-45A0-926B-E3B43C5044E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF7A6C10-3310-45A0-926B-E3B43C5044E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF7A6C10-3310-45A0-926B-E3B43C5044E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF7A6C10-3310-45A0-926B-E3B43C5044E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D5962EC-A3D4-4634-8180-57F1E69C1F86}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D5962EC-A3D4-4634-8180-57F1E69C1F86}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D5962EC-A3D4-4634-8180-57F1E69C1F86}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D5962EC-A3D4-4634-8180-57F1E69C1F86}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DFBE6505-75A4-4D1E-9A81-474CC8EF67AE}
+	EndGlobalSection
+EndGlobal

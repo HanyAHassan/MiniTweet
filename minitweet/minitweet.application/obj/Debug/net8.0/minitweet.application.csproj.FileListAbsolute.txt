@@ -1,0 +1,16 @@
+D:\Projects\Dotnet - Angular\miniTweet\minitweet\minitweet.application\bin\Debug\net8.0\minitweet.application.deps.json
+D:\Projects\Dotnet - Angular\miniTweet\minitweet\minitweet.application\bin\Debug\net8.0\minitweet.application.dll
+D:\Projects\Dotnet - Angular\miniTweet\minitweet\minitweet.application\bin\Debug\net8.0\minitweet.application.pdb
+D:\Projects\Dotnet - Angular\miniTweet\minitweet\minitweet.application\bin\Debug\net8.0\minitweet.domain.dll
+D:\Projects\Dotnet - Angular\miniTweet\minitweet\minitweet.application\bin\Debug\net8.0\minitweet.domain.pdb
+D:\Projects\Dotnet - Angular\miniTweet\minitweet\minitweet.application\obj\Debug\net8.0\minitweet.application.csproj.AssemblyReference.cache
+D:\Projects\Dotnet - Angular\miniTweet\minitweet\minitweet.application\obj\Debug\net8.0\minitweet.application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Dotnet - Angular\miniTweet\minitweet\minitweet.application\obj\Debug\net8.0\minitweet.application.AssemblyInfoInputs.cache
+D:\Projects\Dotnet - Angular\miniTweet\minitweet\minitweet.application\obj\Debug\net8.0\minitweet.application.AssemblyInfo.cs
+D:\Projects\Dotnet - Angular\miniTweet\minitweet\minitweet.application\obj\Debug\net8.0\minitweet.application.csproj.CoreCompileInputs.cache
+D:\Projects\Dotnet - Angular\miniTweet\minitweet\minitweet.application\obj\Debug\net8.0\minitweet.application.sourcelink.json
+D:\Projects\Dotnet - Angular\miniTweet\minitweet\minitweet.application\obj\Debug\net8.0\minitwee.536AAAA7.Up2Date
+D:\Projects\Dotnet - Angular\miniTweet\minitweet\minitweet.application\obj\Debug\net8.0\minitweet.application.dll
+D:\Projects\Dotnet - Angular\miniTweet\minitweet\minitweet.application\obj\Debug\net8.0\refint\minitweet.application.dll
+D:\Projects\Dotnet - Angular\miniTweet\minitweet\minitweet.application\obj\Debug\net8.0\minitweet.application.pdb
+D:\Projects\Dotnet - Angular\miniTweet\minitweet\minitweet.application\obj\Debug\net8.0\ref\minitweet.application.dll
